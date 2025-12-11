@@ -1,0 +1,11 @@
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Local docker build cache (optional)
+**/tp-web-app.tar
+
+# OS files
+.DS_Store
+Thumbs.db
